@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Multi Threaded/Multi Threaded.iml" filepath="$PROJECT_DIR$/Multi Threaded/Multi Threaded.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MultiThreaded/MultiThreaded.iml" filepath="$PROJECT_DIR$/MultiThreaded/MultiThreaded.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SingleThreded/SingleThreded.iml" filepath="$PROJECT_DIR$/SingleThreded/SingleThreded.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ThreadPool/ThreadPool.iml" filepath="$PROJECT_DIR$/ThreadPool/ThreadPool.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Web Server.iml" filepath="$PROJECT_DIR$/.idea/Web Server.iml" />
+    </modules>
+  </component>
+</project>
