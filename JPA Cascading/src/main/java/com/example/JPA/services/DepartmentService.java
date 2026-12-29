@@ -46,7 +46,7 @@ public class DepartmentService {
         s5.setName("Ravi");
         s5.setDepartment(department);
 
-        department.getStudents().addAll(List.of(s1, s2, s3, s4, s5));
+//        department.getStudents().addAll(List.of(s1, s2, s3, s4, s5));
 
         departmentRepository.save(department);
 //        studentRepository.save(s1);

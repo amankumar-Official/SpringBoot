@@ -16,11 +16,18 @@ public class StudentController {
         this.studentServices = studentServices;
     }
 
-    @PostMapping("/{deptId}")
+    @PostMapping
     public ResponseEntity<String> createStudent(
             @RequestBody Student student){
 
         studentServices.createStudent(student);
         return ResponseEntity.ok("DONE");
+    }
+    @GetMapping("/{id}")
+    public ResponseEntity<Student> getStudent(
+            @PathVariable Long id){
+
+        Student student = studentServices.fetchStudentById(id);
+        return ResponseEntity.ok(student);
     }
 }
